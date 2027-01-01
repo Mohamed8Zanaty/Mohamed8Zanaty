@@ -21,8 +21,8 @@
 ## 👨‍💻 About me
 
 - 📱 Building Android apps with Kotlin and Jetpack Compose
-- 🎓 3rd-year Computer & Information Technology student at Ain Shams University
-- 🤝 Head of the Android Committee at the MSP Community, Ain Shams University
+- 🎓 4th-year Computer & Information Technology student at Ain Shams University
+- 🤝 Ex-Head of the Android Committee at the MSP Community, Ain Shams University
 - ⚡ Competitive programming in C++ and C#
 
 ## 🛠️ Tech stack
